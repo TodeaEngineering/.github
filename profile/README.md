@@ -20,9 +20,9 @@
 ## What we do
 
 Todea is a Seoul-based cloud-native engineering consultancy for private-sector
-enterprises across Korea, Japan, and APAC. When a problem spans the network,
-the mesh, the cluster, and your workloads, we lead the investigation and the
-fix, including escalations to vendors and upstream projects.
+enterprises. When a problem spans the network, the mesh, the cluster, and your
+workloads, we lead the investigation and the fix, including escalations to
+vendors and upstream projects.
 
 Our practice areas:
 
@@ -61,8 +61,6 @@ Assess, build, operate. Each engagement is fixed in scope before work starts.
 - Talks · [todea.co.kr/en/talks](https://todea.co.kr/en/talks)
 - LinkedIn · [linkedin.com/company/todea](https://www.linkedin.com/company/todea/)
 - Seoul · 16th Floor, 396 Seocho-daero, Seocho-gu, Seoul 06619, Republic of Korea
-- Coverage · Korea, Japan, and APAC; global remote engagements as inbound
-  demand allows
 
 ---
 
